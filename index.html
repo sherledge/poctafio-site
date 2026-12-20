@@ -3,76 +3,191 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Poctafio — party games for your phone</title>
-  <meta name="description" content="Poctafio makes party games you play together on your phones. Our first game is Bluffsmith, a game of clever lies and spotting the truth.">
+  <title>Thenga Party by Poctafio: five party games for your phones</title>
+  <meta name="description" content="Thenga Party is five quick party games in one Android app. Bluff, spy, doodle, make silly noises and guess words with friends, each on your own phone.">
+  <meta name="theme-color" content="#f2b705">
+  <meta property="og:title" content="Thenga Party: five party games for your phones">
+  <meta property="og:description" content="Bluff, spy, doodle, make silly noises and guess words with friends, each on your own phone.">
+  <meta property="og:image" content="https://poctafio.in/img/icon.png">
+  <meta property="og:url" content="https://poctafio.in/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/SpaceGrotesk-Bold.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="home">
   <header class="site">
     <div class="wrap">
-      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">P</span>Poctafio</a>
+      <a class="brand" href="./"><img src="favicon.svg" alt="" width="42" height="42">Poctafio</a>
       <nav class="site" aria-label="Main">
-        <a href="./" aria-current="page">Home</a>
+        <a href="./#games">Games</a>
         <a href="privacy.html">Privacy</a>
         <a href="contact.html">Contact</a>
       </nav>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="wrap">
-      <h1>Party games for <span class="accent">your phone</span>.</h1>
-      <p>Poctafio is an independent game studio from India. We make quick, funny games
-        that friends play together, each on their own phone, in the same room or far apart.</p>
-    </div>
-  </section>
-
   <main>
-    <div class="wrap">
-      <article class="card game" aria-labelledby="bluffsmith">
-        <div class="game-badge" aria-hidden="true">B</div>
+    <section class="hero">
+      <div class="wrap">
         <div>
-          <h2 id="bluffsmith">Bluffsmith</h2>
-          <span class="tag">3–8 players</span><span class="tag">Android</span><span class="tag">Coming soon to Google Play</span>
-          <p>Every round brings a strange but true fact with a word missing. Everyone writes a
-            fake answer that sounds real. Then all the answers are mixed together, and each
-            player tries to pick the truth. You score for finding it, and for every friend
-            who falls for your lie.</p>
+          <h1>Five silly games. One loud room.</h1>
+          <p class="lead">Thenga Party is a party in one app. Everyone plays on their own phone, on the same
+            sofa or in different cities.</p>
+          <div class="actions">
+            <a class="button" href="#games">Meet the games</a>
+            <span class="soon">Coming soon to Google Play</span>
+          </div>
         </div>
-      </article>
-
-      <div class="steps">
-        <div class="card">
-          <div class="num" aria-hidden="true">1</div>
-          <h3>Make a room</h3>
-          <p>One player creates a room, and friends join it with the room code.</p>
-        </div>
-        <div class="card">
-          <div class="num" aria-hidden="true">2</div>
-          <h3>Write a lie</h3>
-          <p>Read the question and type a fake answer that could fool your friends.</p>
-        </div>
-        <div class="card">
-          <div class="num" aria-hidden="true">3</div>
-          <h3>Find the truth</h3>
-          <p>Pick the real answer from the list, then see who fooled whom.</p>
+        <div class="phones">
+          <div class="phone left"><img src="img/screen-doodlesmith.jpg" width="540" height="1170" alt="Doodlesmith: drawing a fish out for a walk"></div>
+          <div class="phone right"><img src="img/screen-noisesmith.jpg" width="540" height="1170" alt="Noisesmith: recording your best ghost noise"></div>
+          <div class="phone front"><img src="img/screen-home.jpg" width="540" height="1170" alt="The Thenga Party home screen with its five games"></div>
         </div>
       </div>
+    </section>
 
-      <section class="section" aria-labelledby="privacy-short">
-        <h2 id="privacy-short">Simple and private</h2>
-        <p>No account, no sign-up, no ads and no tracking. You pick a nickname, play, and your
-          game is deleted from our server when the room ends. Read the full
-          <a href="privacy.html">privacy policy</a>.</p>
-      </section>
-    </div>
+    <div class="strip" aria-hidden="true"><div><span>Private rooms only</span><span>No strangers</span><span>Bring snacks</span><span>Trust no one</span><span>Bad art welcome</span><span>Act natural</span><span>Truth sold separately</span><span>One more round?</span><span>Private rooms only</span><span>No strangers</span><span>Bring snacks</span><span>Trust no one</span><span>Bad art welcome</span><span>Act natural</span><span>Truth sold separately</span><span>One more round?</span></div></div>
+
+    <section class="part" id="games">
+      <div class="wrap">
+        <h2>Pick your poison</h2>
+        <p class="lead">Quick rounds, simple rules, and nobody has to read a rulebook.</p>
+        <div class="games">
+          <article class="game bluff" data-letter="B">
+            <img src="img/bluffsmith.png" alt="" width="656" height="360">
+            <h3>Bluffsmith</h3>
+            <span class="players">3–8 players</span>
+            <p class="line">Trust no one.</p>
+            <p>A strange but true fact, with one word missing. Write a lie that sounds real, then try to find the truth hiding among everyone else’s.</p>
+            <details>
+              <summary>How to play</summary>
+              <ol>
+                <li>Read the question and write a fake answer.</li>
+                <li>Spot the true answer hidden among the lies.</li>
+                <li>Score for finding the truth, and for every friend you fool.</li>
+              </ol>
+            </details>
+          </article>
+          <article class="game spy" data-letter="S">
+            <img src="img/spysmith.png" alt="" width="656" height="360">
+            <h3>Spysmith</h3>
+            <span class="players">3–6 players</span>
+            <p class="line">One of you is lying.</p>
+            <p>Everyone knows the secret word, except the spy. One-word clues, guilty faces and a vote to settle it.</p>
+            <details>
+              <summary>How to play</summary>
+              <ol>
+                <li>Everyone gets a secret word, except the spy.</li>
+                <li>Take turns giving a one-word clue. Spy, try to blend in!</li>
+                <li>Compare the clues, then vote for the spy.</li>
+              </ol>
+            </details>
+          </article>
+          <article class="game doodle" data-letter="D">
+            <img src="img/doodlesmith.png" alt="" width="656" height="360">
+            <h3>Doodlesmith</h3>
+            <span class="players">3–6 players</span>
+            <p class="line">Bad art welcome.</p>
+            <p>Draw something silly with one finger. Your friends make up titles for it, and somebody will believe the wrong one.</p>
+            <details>
+              <summary>How to play</summary>
+              <ol>
+                <li>Draw the prompt you are given.</li>
+                <li>Write a fake title for each friend’s drawing.</li>
+                <li>Find the real title and fool your friends.</li>
+              </ol>
+            </details>
+          </article>
+          <article class="game noise" data-letter="N">
+            <img src="img/noisesmith.png" alt="" width="656" height="360">
+            <h3>Noisesmith</h3>
+            <span class="players">3–6 players</span>
+            <p class="line">Make some noise.</p>
+            <p>Hear a cow, a kettle or a confused robot. Copy it with your own voice, and the silliest try wins.</p>
+            <details>
+              <summary>How to play</summary>
+              <ol>
+                <li>Listen closely to a short sound.</li>
+                <li>Record yourself copying it.</li>
+                <li>Play everyone’s try and vote for the silliest.</li>
+              </ol>
+            </details>
+          </article>
+          <article class="game guess" data-letter="G">
+            <img src="img/guessmith.png" alt="" width="656" height="360">
+            <h3>Guessmith</h3>
+            <span class="players">2 players</span>
+            <p class="line">Five letters, no panic.</p>
+            <p>One hidden word, one shared board and one partner. Crack it together before the guesses run out.</p>
+            <details>
+              <summary>How to play</summary>
+              <ol>
+                <li>Team up with a friend to find a secret word.</li>
+                <li>Green letters are in the right spot, orange in the wrong spot.</li>
+                <li>Crack it together within 6 guesses.</li>
+              </ol>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="part">
+      <div class="wrap">
+        <h2>Playing in under a minute</h2>
+        <div class="start">
+          <div>
+            <div class="show" aria-hidden="true"><span class="ticket">Create room</span></div>
+            <h3>1. Make a room</h3>
+            <p>Pick a game, a nickname and an animal. That’s all the setup there is.</p>
+          </div>
+          <div>
+            <div class="show" aria-hidden="true"><div class="tiles"><b>C</b><b>O</b><b>C</b><b>O</b></div></div>
+            <h3>2. Share the code</h3>
+            <p>Send your friends the 4-letter code. They type it in, and they’re at the party.</p>
+          </div>
+          <div>
+            <div class="show" aria-hidden="true"><span class="ticket ready">I’m ready!</span></div>
+            <h3>3. Tap ready</h3>
+            <p>When everyone is in, the host starts. Lost your signal? Come back and carry on.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="promise">
+      <div class="wrap">
+        <div>
+          <h2>Just friends and a good time</h2>
+          <p>Open the app, share a code, start laughing. Our <a href="privacy.html">privacy policy</a>
+            says exactly what we handle and for how long.</p>
+        </div>
+        <dl>
+          <div><dt>No account</dt><dd>Pick a nickname and play. No sign-up, no email.</dd></div>
+          <div><dt>No ads</dt><dd>And no tracking across other apps.</dd></div>
+          <div><dt>No strangers</dt><dd>There’s no room list to browse. You choose who gets the code.</dd></div>
+          <div><dt>Nothing kept</dt><dd>Your game is deleted from our server when the room ends.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="part">
+      <div class="wrap studio">
+        <img src="favicon.svg" alt="The Thenga Party coconut, winking in a party hat" width="190" height="190">
+        <div>
+          <h2>Why a coconut?</h2>
+          <p><em>Thenga</em> is the Malayalam word for coconut. Poctafio is an independent game studio from
+            India, and this one is our mascot. Ideas, bugs or just hello:
+            <a href="mailto:admin@poctafio.in"><strong>admin@poctafio.in</strong></a>.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site">
     <div class="wrap">
       <span>© 2026 Poctafio</span>
-      <span><a href="privacy.html">Privacy policy</a> · <a href="contact.html">Contact</a> · <a href="mailto:admin@poctafio.in">admin@poctafio.in</a></span>
+      <span><a href="privacy.html">Privacy policy</a><a href="contact.html">Contact</a><a href="mailto:admin@poctafio.in">admin@poctafio.in</a></span>
     </div>
   </footer>
 </body>
